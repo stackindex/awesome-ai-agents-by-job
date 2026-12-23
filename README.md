@@ -46,6 +46,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [ChatGPT Deep Research](https://help.openai.com/en/articles/10500283-deep-research-in-chatgpt) - Investigates a question across selected websites, files and connected sources and returns a cited report.
 - [Elicit](https://elicit.com/) - Finds relevant papers, extracts study details and synthesizes evidence for a literature review.
 - [Gemini Deep Research](https://gemini.google/overview/deep-research/) - Creates a research plan, searches for sources and organizes findings into a report.
+- [Health Vietnam MCP](https://github.com/healthvietnam/healthvietnam.com) - Synthesizes evidence-based clinical formulas across 60 calculators, 52 health quizzes, and 134,700+ Vietnam medical facilities via zero-auth MCP tools and agent skills.
 
 ## Recruiting
 
