@@ -63,6 +63,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [Improvado AI Agent](https://improvado.io/products/ai-agent) - Analyzes campaign performance from connected data, turns results into charts and dashboards, and schedules recurring reports.
 - [Jasper Agents](https://www.jasper.ai/agents) - Turns a marketing brief into related assets for different channels using a shared brand voice.
 - [Lindy](https://www.lindy.ai/) - Connects marketing tools to prepare recurring client reports and coordinate content tasks.
+- [MartLLM](https://martllm.com) - Turns a product page or prompt into product shots and short ad clips, quoting the cost before each call.
 - [Vidmoat](https://vidmoat.com/) - Edits uploaded footage from a plain-language brief into a captioned, colour-graded video on an editable timeline for a person to review.
 - [Writesonic](https://writesonic.com/) - Tracks brand mentions in AI search answers and uses the findings to guide content updates.
 
