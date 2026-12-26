@@ -80,6 +80,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [Glean Agents](https://www.glean.com/ai-agents) - Retrieves internal information across company tools and uses it to carry out multi-step requests.
 - [Moveworks](https://www.moveworks.com/) - Handles employee service requests by finding internal guidance and taking actions in enterprise applications.
 - [Notion Custom Agents](https://www.notion.com/product/agents) - Runs recurring tasks such as triaging requests and preparing team updates from workspace content.
+- [Octopus Prime](https://octopusprimeai.com/) - Runs daily and weekly jobs such as research, data entry and reports in the apps a team already uses, and waits for approval before risky steps.
 - [Reclaim](https://reclaim.ai/) - Schedules tasks and focus blocks around existing meetings and adjusts the calendar when priorities shift.
 - [Zapier Agents](https://zapier.com/agents) - Follows team instructions to retrieve records and update connected applications when an event occurs.
 
