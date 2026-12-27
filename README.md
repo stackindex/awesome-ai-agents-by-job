@@ -29,6 +29,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [11x Outbound](https://www.11x.ai/outbound) - Researches target accounts, drafts emails and social messages, and books meetings with interested prospects.
 - [Apollo AI](https://www.apollo.io/ai) - Combines prospect data and buying signals to suggest next steps for a sales team.
 - [Claygent](https://www.clay.com/claygent) - Researches companies on the web and returns structured findings for use in a sales workflow.
+- [LinkedCamp](https://www.linkedcamp.com/mcp) - Builds and runs LinkedIn and email outreach campaigns and sequences, handles replies in a unified inbox, and pulls reports for lead generation agencies.
 - [Regie.ai](https://regie.ai/) - Finds relevant events at target companies and uses them to draft timely outreach.
 
 ## Customer Support
