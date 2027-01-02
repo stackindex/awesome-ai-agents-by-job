@@ -90,6 +90,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [GitHub Copilot Cloud Agent](https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github) - Takes an assigned GitHub issue and implements changes in a pull request.
 - [GitLab Duo Developer Flow](https://docs.gitlab.com/user/project/merge_requests/developer/) - Turns a GitLab issue into a draft merge request and responds to review comments.
 - [OpenHands](https://docs.openhands.dev/overview/introduction) - Runs coding tasks in isolated workspaces on a schedule or in response to repository events.
+- [Seb AI](https://sebaioffical.lovable.app) - Free chat assistant with a Coder model, tool use and reasoning for debugging and writing code, no sign-up needed.
 - [Sentry Seer](https://sentry.io/product/seer/) - Investigates a reported application error and proposes a fix using the surrounding code and event data.
 - [Tembo](https://www.tembo.io/) - Starts cloud coding sessions from team requests and returns changes for review in a pull request.
 
