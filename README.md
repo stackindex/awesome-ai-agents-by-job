@@ -60,6 +60,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 ## Marketing
 
 - [Copy.ai](https://www.copy.ai/) - Combines research, brand instructions and reusable workflows to produce campaign copy from a brief.
+- [GenPlenty MCP](https://github.com/CreativeValue/genplenty-mcp) - Lets an agent quote a product visual, generate it with approval and reuse it as the opening frame of a video.
 - [Improvado AI Agent](https://improvado.io/products/ai-agent) - Analyzes campaign performance from connected data, turns results into charts and dashboards, and schedules recurring reports.
 - [Jasper Agents](https://www.jasper.ai/agents) - Turns a marketing brief into related assets for different channels using a shared brand voice.
 - [Lindy](https://www.lindy.ai/) - Connects marketing tools to prepare recurring client reports and coordinate content tasks.
